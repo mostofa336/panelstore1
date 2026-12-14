@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title> X CHEATS - NON ROOT  - Buy Free Fire Panel and Mod Apk
+</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Rafi Panel – Fast, secure &amp; trusted Free Fire Panel and Mod Apk in Bangladesh. Get instant delivery, cheap prices, special offers and 24/7 support only at Rafi Panel." />
+    <meta name="keywords" content="Free Fire,ff" />
+
+            
+        <link rel="shortcut icon" type="image/png" href="../uploads/settings/01M80SMQ01C1SFAP5F2M75DHT1.png">
+    
+    
+    
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rafipanel.com/topup/x%20Cheats-x-non-root">
+    <meta property="og:title" content=" X CHEATS - NON ROOT  - Buy Free Fire Panel and Mod Apk
+">
+    <meta property="og:description" content="Rafi Panel – Fast, secure &amp; trusted Free Fire Panel and Mod Apk in Bangladesh. Get instant delivery, cheap prices, special offers and 24/7 support only at Rafi Panel.">
+    
+    
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://rafipanel.com/topup/x%20Cheats-x-non-root">
+    <meta property="twitter:title" content=" X CHEATS - NON ROOT  - Buy Free Fire Panel and Mod Apk
+">
+    <meta property="twitter:description" content="Rafi Panel – Fast, secure &amp; trusted Free Fire Panel and Mod Apk in Bangladesh. Get instant delivery, cheap prices, special offers and 24/7 support only at Rafi Panel.">
+    
+    
+    <link rel="stylesheet" href="../assets/template/css/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/template/fonts/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="../assets/template/js/toastr/toastr.min.css">
+    <link rel="stylesheet" href="../assets/template/css/tailwindcss.css">
+    <link rel="stylesheet" href="../assets/template/css/styles.css%253Fv=740.css">
+    <link rel="stylesheet" href="../assets/template/css/custom-styles.css%253Fv=425.css">
+
+    <style>
+        :root {
+            --theme-color: #10B982;
+            --bg-light: #F8FAFC;
+            --card-white: #FFFFFF;
+            --border-light: #E2E8F0;
+            --text-dark: #1E293B;
+            --text-muted: #64748B;
+        }
+
+        /* Clean White / Light UI */
+        body, html, .body-bg {
+            background-color: var(--bg-light) !important;
+            background-image: none !important;
+            color: var(--text-dark) !important;
+        }
+
+        .header {
+            background-color: #FFFFFF !important;
+            border-bottom: 1px solid var(--border-light);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+
+        .balance-pill {
+            background-color: #FFFFFF !important;
+            border: 1px solid #E2E8F0 !important;
+            color: #1E293B !important;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+            transition: all 0.2s ease;
+        }
+
+        .balance-pill:hover {
+            border-color: var(--theme-color) !important;
+        }
+
+        /* Sidebar Fix: Light Theme */
+        #userMenu { z-index: 999999 !important; }
+        
+        .nav-overlay {
+            background-color: rgba(15, 23, 42, 0.5) !important;
+            backdrop-filter: blur(4px);
+        }
+
+        .profile-sidebar {
+            background-color: #FFFFFF !important;
+            border-left: 1px solid #E2E8F0 !important;
+            width: 300px !important;
+            height: 100vh !important;
+            position: fixed !important;
+            top: 0;
+            right: 0;
+            display: flex !important;
+            flex-direction: column !important;
+            box-shadow: -10px 0 40px rgba(15, 23, 42, 0.12);
+            overflow: hidden;
+        }
+
+        .sidebar-header {
+            padding: 30px 20px;
+            background: #F8FAFC;
+            border-bottom: 1px solid #E2E8F0;
+            flex-shrink: 0;
+            text-align: center;
+        }
+
+        .sidebar-body {
+            flex-grow: 1;
+            overflow-y: auto !important;
+            padding: 15px 0;
+        }
+
+        .sidebar-footer {
+            padding: 20px;
+            background: #F8FAFC;
+            border-top: 1px solid #E2E8F0;
+            flex-shrink: 0;
+        }
+
+        .sidebar-link {
+            display: flex !important;
+            align-items: center !important;
+            gap: 15px;
+            padding: 12px 20px;
+            margin: 6px 15px;
+            background: #F8FAFC;
+            border: 1px solid #E2E8F0;
+            border-radius: 12px;
+            color: #1E293B !important;
+            text-decoration: none !important;
+            font-weight: 600;
+            transition: 0.2s;
+        }
+
+        .sidebar-link:hover {
+            border-color: var(--theme-color);
+            background: #ECFDF5;
+            color: #059669 !important;
+        }
+
+        .sidebar-link i {
+            color: var(--theme-color);
+            width: 20px;
+            text-align: center;
+        }
+
+        .profile-img-btn {
+            width: 38px !important;
+            height: 38px !important;
+            border-radius: 50%;
+            border: 2px solid #10B982;
+            object-fit: cover;
+        }
+
+        /* Card & List Improvements */
+        .bg-white, .list-group-item, .content-box, .panel {
+            background-color: var(--card-white) !important;
+            border: 1px solid var(--border-light) !important;
+            color: var(--text-dark) !important;
+        }
+
+        h1, h2, h3, h4, h5, label, .text-gray-900, .text-black {
+            color: var(--text-dark);
+        }
+
+        /* Sticky Bottom Menu matching Screenshot */
+        .sticky-footer-container {
+            background-color: #FFFFFF !important;
+            border-top: 1px solid #E2E8F0 !important;
+            box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.04) !important;
+        }
+
+        .sticky-footer-item a {
+            color: #475569 !important;
+            font-weight: 600;
+            text-decoration: none !important;
+            transition: color 0.2s ease;
+        }
+
+        .sticky-footer-item a:hover,
+        .sticky-footer-item a:focus {
+            color: #10B982 !important;
+        }
+
+                    body { padding-bottom: 70px; }
+            </style>
+
+    <!-- সম্পূর্ণ সাইটে টেক্সট সিলেক্ট ও কপি বন্ধ করার স্টাইল (ইনপুট ব্যতীত) -->
+    <style>
+        body {
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+        }
+        input, textarea, [contenteditable="true"] {
+            -webkit-user-select: text !important;
+            -moz-user-select: text !important;
+            -ms-user-select: text !important;
+            user-select: text !important;
+        }
+    </style>
+
+    <style>
+    .checkout-card {
+        background-color: #FFFFFF !important;
+        border: 1px solid #E2E8F0 !important;
+        box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04) !important;
+    }
+
+    .checkout-input {
+        width: 100%;
+        background-color: #F8FAFC !important;
+        color: #1E293B !important;
+        border: 1px solid #CBD5E1 !important;
+        border-radius: 10px !important;
+        padding: 10px 12px !important;
+        font-size: 14px !important;
+        outline: none !important;
+    }
+    .checkout-input:focus {
+        border-color: #10B982 !important;
+        background-color: #FFFFFF !important;
+    }
+
+    .checkout-summary-box {
+        background-color: #F8FAFC !important;
+        border: 1px solid #E2E8F0 !important;
+        border-radius: 12px !important;
+        padding: 12px !important;
+    }
+
+    /* ১. প্রোডাক্ট ভেরিয়েন্টগুলোর স্টাইল */
+    .checkout_page .variation_list {
+        background-color: #FFFFFF !important; 
+        border: 1.5px solid #E2E8F0 !important; 
+        color: #1E293B !important;
+        border-radius: 12px !important;
+        font-size: 13px !important; 
+        font-weight: 600 !important;
+        padding: 10px 12px !important;
+        min-height: 54px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        transition: all 0.25s ease !important;
+        box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03) !important;
+    }
+
+    .checkout_page .variation_list .font-primary {
+        font-size: 13px !important;
+        font-weight: 700 !important;
+        color: #1E293B !important;
+    }
+
+    .checkout_page .variation_list.selected_variation {
+        border-color: #10B982 !important; 
+        box-shadow: 0 0 0 2px rgba(16, 185, 130, 0.2) !important;
+        background-color: #ECFDF5 !important;
+    }
+
+    .checkout_page .variation_list.selected_variation svg {
+        color: #10B982 !important;
+    }
+
+    /* ২. কোয়ান্টিটি (Quantity) */
+    #quantity {
+        background-color: transparent !important; 
+        color: #1E293B !important;
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        text-align: center !important;
+        font-weight: 800 !important;
+        font-size: 16px !important;
+    }
+
+    /* ৩. পেমেন্ট মেথড কার্ড */
+    .checkout_page .flex.justify-center.py-3.px-2 {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: stretch !important;
+        gap: 10px !important; 
+        padding: 12px 10px !important;
+    }
+
+    .checkout_page .pm_list {
+        display: flex !important;
+        flex-direction: column !important;
+        flex: 1 1 50% !important;
+        max-width: 250px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .checkout_page .pm_list .m-1 {
+        display: flex !important;
+        flex-direction: column !important;
+        flex-grow: 1 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .checkout_page .pm_list label {
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: space-between !important;
+        flex-grow: 1 !important;
+        height: 135px !important;
+        min-height: 135px !important;
+        max-height: 135px !important;
+        background-color: #FFFFFF !important;
+        border: 1.5px solid #E2E8F0 !important;
+        border-radius: 12px !important;
+        padding: 10px 0 0 0 !important;
+        margin: 0 !important;
+        transition: all 0.25s ease !important;
+        overflow: hidden !important;
+        position: relative !important;
+        box-sizing: border-box !important;
+    }
+
+    .checkout_page .pm_list label img {
+        max-height: 62px !important;
+        width: auto !important;
+        object-fit: contain !important;
+        margin: auto !important;
+        display: block !important;
+    }
+
+    .checkout_page .pm_list label .pm-title-bar {
+        background-color: #F1F5F9 !important;
+        width: 100% !important;
+        padding: 8px 6px !important;
+        text-align: center !important;
+        border-top: 1px solid #E2E8F0 !important;
+    }
+
+    .checkout_page .pm_list label .pm-title-bar p {
+        color: #1E293B !important;
+        font-weight: 700 !important;
+        font-size: 11px !important;
+        margin: 0 !important;
+        line-height: 1.3 !important;
+        text-transform: uppercase !important;
+    }
+
+    .checkout_page .pm_list.active_pm label {
+        border-color: #10B982 !important;
+        box-shadow: 0 0 0 2px rgba(16, 185, 130, 0.2) !important;
+        background-color: #ECFDF5 !important;
+    }
+
+    .checkout_page .pm_list.active_pm label .pm-title-bar {
+        background-color: #10B982 !important;
+        border-top-color: #10B982 !important;
+    }
+
+    .checkout_page .pm_list.active_pm label .pm-title-bar p,
+    .checkout_page .pm_list.active_pm label .pm-title-bar span {
+        color: #FFFFFF !important;
+    }
+
+    /* ৪. BUY NOW / LOG IN বাটন */
+    .gosizi-btn, .buy_now_btn, .checkout_login {
+        background-color: #10B982 !important; 
+        color: #FFFFFF !important; 
+        font-size: 15px !important;
+        font-weight: 800 !important;
+        border-radius: 10px !important;
+        padding: 12px !important;
+        text-align: center !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        border: none !important;
+        text-transform: uppercase !important;
+        transition: all 0.25s ease !important;
+        box-shadow: 0 4px 12px rgba(16, 185, 130, 0.3) !important;
+        text-decoration: none !important;
+        width: 100% !important;
+        cursor: pointer;
+    }
+
+    .gosizi-btn:disabled, .buy_now_btn:disabled {
+        opacity: 0.6 !important;
+        cursor: not-allowed !important;
+    }
+
+    .gosizi-btn:hover:not(:disabled), .buy_now_btn:hover:not(:disabled), .checkout_login:hover {
+        background-color: #059669 !important; 
+        color: #FFFFFF !important; 
+    }
+
+    .rules-content, .rules-content p, .rules-content span, .rules-content li, .rules-content div {
+        color: #334155 !important;
+    }
+</style>
+    
+</head>
+
+<body>
+<div class="body-bg">
+
+
+<div class="header">
+  <div class="container m-auto px-3 py-2.5 md:px-0">
+    <nav class="flex items-center justify-between">
+      <a href="../index.html">
+        <img src="../uploads/settings/01M80SMPZXEXAPEMVC1Y0RZQ1R.png" alt="Rafi Panel" class="w-28 md:w-44 logo">
+      </a>
+      
+      <div class="relative flex items-center gap-2.5">
+          <nav class="hidden md:block mr-4">
+              <a href="../index.html#topup" class="mx-2 font-bold text-slate-700 hover:text-[#10B982] no-underline transition">Topup</a>
+              <a href="../page/contact-us.html" class="mx-2 font-bold text-slate-700 hover:text-[#10B982] no-underline transition">Contact Us</a>
+          </nav>
+
+                          <div class="flex items-center gap-2">
+                <a href="../login.html" 
+                   class="rounded-full px-4 py-1.5 text-xs font-bold no-underline transition shadow-sm"
+                   style="background-color: #FFFFFF !important; color: #1E293B !important; border: 1px solid #CBD5E1 !important;">
+                   LOGIN
+                </a>
+                <a href="../register.html" 
+                   class="rounded-full px-4 py-1.5 text-xs font-bold no-underline transition shadow-sm"
+                   style="background-color: #10B982 !important; color: #FFFFFF !important; border: 1px solid #10B982 !important;">
+                   REGISTER
+                </a>
+              </div>
+                  </div>
+
+      
+          </nav>
+  </div>
+</div>
+
+    
+    <!--- checkout page--->
+<div style="background-color: #F8FAFC; min-height: 100vh; padding-top: 10px; padding-bottom: 30px;">
+   <div class="p-2 container m-auto checkout_page">
+      
+      <!-- Product Header Card -->
+      <div class="checkout-card rounded-md p-2 mb-2">
+         <div class="flex items-center">
+            <div>
+               <img class="rounded-3xl p-1 w-20 h-20 object-cover" src="../uploads/media/169/01M9DQCEBBTDYYHAR9MG4N2P9H.png" alt=" X CHEATS - NON ROOT ">
+            </div>
+            <div class="flex items-center ml-2">
+               <div>
+                  <h2 class="text-lg font-bold capitalize m-0" style="color: #1E293B !important;"> X CHEATS - NON ROOT </h2>
+                  <div class="text-sm text-left mt-1" style="color: #64748B !important;">
+                     <span>Game / Voucher</span>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+
+      <div>
+         <form id="buyNowForm" method="POST" action="https://rafipanel.com/topup/buynow" class="md:flex gap-3">
+            <input type="hidden" name="_token" value="Zs2s8DBKgizjkJ6UYNGuk3cBWPIxgJGD7j6ODcFG" autocomplete="off">            <input type="hidden" name="variation_id" id="variation_id" value="">
+            <input type="hidden" name="variation_price" id="variation_price" value="">
+                        <input type="hidden" name="payment_method" id="payment_method" value="wallet">
+            
+            <!-- Left Column: Select Recharge -->
+            <section class="w-full md:w-2/3 mt-2">
+               <div class="checkout-card rounded-md">
+                  <div class="text-left px-3 py-2 flex items-center">
+                     <div class="_order_header_step_circle mr-2" style="background-color: #10B982 !important; color: #FFFFFF !important;">1</div>
+                     <h2 class="text-lg py-1 font-bold m-0" style="color: #1E293B !important;"> Select Recharge </h2>
+                  </div>
+                  <hr style="border-color: #E2E8F0; margin: 0;">
+                  <div class="p-2 md:p-4 inline-grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 gap-2 package-item-outer w-full">
+                                          
+                     <button type="button" class="sm-device-package mb-0 w-full list-group-item flex content-between p-2 active:order-0 variation_list " 
+                        style="font-size: 11px; position: relative; overflow: hidden; display: flex; justify-content: space-between; align-items: center; min-height: 54px;"
+                        id="297" data-price="50.00">
+                        <div class="w-full flex flex-wrap items-center">
+                           <div class="flex items-center">
+                              <svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="circle" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="svg-inline--fa h-2 mr-2 w-4 fa-circle fa-w-16 fa-2x" style="color: #CBD5E1;">
+                                 <path fill="currentColor" d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path>
+                              </svg>
+                              <span class="text-xs font-primary text-left" style="color: #1E293B !important;">1 days </span>
+                           </div>
+                                                   </div>
+
+                        <!-- Pricing Section -->
+                        <div style="min-width: 60px; text-align: right; display: flex; flex-direction: column; align-items: flex-end; justify-content: center;">
+                                                         <span style="color: #10B982 !important; font-size: 14px; font-weight: 800;">৳50</span>
+                                                   </div>
+                     </button>
+                                          
+                     <button type="button" class="sm-device-package mb-0 w-full list-group-item flex content-between p-2 active:order-0 variation_list " 
+                        style="font-size: 11px; position: relative; overflow: hidden; display: flex; justify-content: space-between; align-items: center; min-height: 54px;"
+                        id="298" data-price="100.00">
+                        <div class="w-full flex flex-wrap items-center">
+                           <div class="flex items-center">
+                              <svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="circle" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="svg-inline--fa h-2 mr-2 w-4 fa-circle fa-w-16 fa-2x" style="color: #CBD5E1;">
+                                 <path fill="currentColor" d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path>
+                              </svg>
+                              <span class="text-xs font-primary text-left" style="color: #1E293B !important;">3 days </span>
+                           </div>
+                                                   </div>
+
+                        <!-- Pricing Section -->
+                        <div style="min-width: 60px; text-align: right; display: flex; flex-direction: column; align-items: flex-end; justify-content: center;">
+                                                         <span style="color: #10B982 !important; font-size: 14px; font-weight: 800;">৳100</span>
+                                                   </div>
+                     </button>
+                                          
+                     <button type="button" class="sm-device-package mb-0 w-full list-group-item flex content-between p-2 active:order-0 variation_list " 
+                        style="font-size: 11px; position: relative; overflow: hidden; display: flex; justify-content: space-between; align-items: center; min-height: 54px;"
+                        id="299" data-price="200.00">
+                        <div class="w-full flex flex-wrap items-center">
+                           <div class="flex items-center">
+                              <svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="circle" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="svg-inline--fa h-2 mr-2 w-4 fa-circle fa-w-16 fa-2x" style="color: #CBD5E1;">
+                                 <path fill="currentColor" d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path>
+                              </svg>
+                              <span class="text-xs font-primary text-left" style="color: #1E293B !important;">7 days </span>
+                           </div>
+                                                   </div>
+
+                        <!-- Pricing Section -->
+                        <div style="min-width: 60px; text-align: right; display: flex; flex-direction: column; align-items: flex-end; justify-content: center;">
+                                                         <span style="color: #10B982 !important; font-size: 14px; font-weight: 800;">৳200</span>
+                                                   </div>
+                     </button>
+                                          
+                     <button type="button" class="sm-device-package mb-0 w-full list-group-item flex content-between p-2 active:order-0 variation_list " 
+                        style="font-size: 11px; position: relative; overflow: hidden; display: flex; justify-content: space-between; align-items: center; min-height: 54px;"
+                        id="300" data-price="300.00">
+                        <div class="w-full flex flex-wrap items-center">
+                           <div class="flex items-center">
+                              <svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="circle" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="svg-inline--fa h-2 mr-2 w-4 fa-circle fa-w-16 fa-2x" style="color: #CBD5E1;">
+                                 <path fill="currentColor" d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path>
+                              </svg>
+                              <span class="text-xs font-primary text-left" style="color: #1E293B !important;">15 days </span>
+                           </div>
+                                                   </div>
+
+                        <!-- Pricing Section -->
+                        <div style="min-width: 60px; text-align: right; display: flex; flex-direction: column; align-items: flex-end; justify-content: center;">
+                                                         <span style="color: #10B982 !important; font-size: 14px; font-weight: 800;">৳300</span>
+                                                   </div>
+                     </button>
+                                       </div>
+
+                  <!--- Tutorial Button ---> 
+                                 </div>
+            </section>
+
+            <!-- Right Column: Account Info, Quantity & Payment Methods -->
+            <div class="w-full md:w-1/3 mt-2">
+               
+                              <!--- quantity --->
+               <section class="mb-2">
+                  <div class="checkout-card flex justify-between items-center px-3 py-1 rounded-md quantity-container">
+                     <div class="my-auto font-bold text-sm" style="color: #1E293B !important;"> Quantity </div>
+                     <div>
+                        <label for="quantity" class="sr-only"> Quantity </label>
+                        <div class="flex items-center my-2 rounded-full px-2 quantity-options" style="border: 1.5px solid #E2E8F0; background-color: #F8FAFC;">
+                           <div class="cursor-pointer w-7 h-7 flex items-center justify-center" id="decrease" style="color: #1E293B !important;">
+                              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" class="h-5 w-5">
+                                 <path stroke-linecap="round" stroke-linejoin="round" d="M20 12H4"></path>
+                              </svg>
+                           </div>
+                           <input value="1" min="1" autocomplete="off" type="number" class="h-9 w-14 border-transparent text-center [&::-webkit-inner-spin-button]:appearance-none" id="quantity" name="quantity" style="background-color: transparent !important; color: #1E293B !important; font-weight: 800; font-size: 16px;">
+                           <div class="cursor-pointer w-7 h-7 flex items-center justify-center" id="increase" style="color: #1E293B !important;">
+                              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"></path>
+                              </svg>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </section>
+               <!--- /quantity --->
+               
+               <!-- Payment Methods -->
+               <section>
+                  <div class="checkout-card mt-2 rounded-md">
+                     <div class="text-left px-3 py-2 flex items-center">
+                        <div class="_order_header_step_circle mr-2" style="background-color: #10B982 !important; color: #FFFFFF !important;">3</div>
+                        <h2 class="text-lg py-1 font-bold m-0" style="color: #1E293B !important;"> Payment Methods </h2>
+                     </div>
+                     <hr style="border-color: #E2E8F0; margin: 0;">
+
+                     <div class="flex justify-center py-3 px-2">
+                                                <div class="w-full pm_list" id="wallet">
+                           <div class="m-1">
+                              <label for="wallet_radio" class="mb-0 w-full list-group-item cursor-pointer">
+                                 <span class="absolute left-0 check_selected element-check-label"></span>
+                                 <img src="../assets/template/images/wallet.png" alt="wallet">
+                                 <input id="wallet_radio" name="send" type="radio" class="absolute" value="1" style="visibility: hidden;">
+                                 <div class="pm-title-bar">
+                                    <p>
+                                       Wallet Pay
+                                                                           </p>
+                                 </div>
+                              </label>
+                           </div>
+                        </div>
+                        
+                        <div class="text-center w-full pm_list" id="payment_gateway">
+                           <div class="m-1">
+                              <label for="sslcom" class="mb-0 w-full list-group-item cursor-pointer">
+                                 <span class="absolute check_selected left-0"></span>
+                                 <img src="../assets/template/images/bd_payments.png" alt="Instant Pay">
+                                 <input id="sslcom" name="send" type="radio" class="absolute" value="2" style="visibility: hidden;">
+                                 <div class="pm-title-bar">
+                                    <p>Instant Pay</p>
+                                 </div>
+                              </label>
+                           </div>
+                        </div>
+                     </div>
+
+                     <!-- Balance & Total Cost Summary -->
+                     <div class="px-3 pb-4">
+                        <div class="checkout-summary-box mb-3">
+                           <div class="text-xs flex items-center justify-between mb-2" style="color: #475569 !important;">
+                              <span class="flex items-center">
+                                 <svg aria-hidden="true" focusable="false" data-prefix="far" data-icon="info-circle" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="h-4 w-4 mr-1.5 flex-shrink-0" style="color: #10B982 !important;">
+                                    <path fill="currentColor" d="M256 8C119.043 8 8 119.083 8 256c0 136.997 111.043 248 248 248s248-111.003 248-248C504 119.083 392.957 8 256 8zm0 448c-110.532 0-200-89.431-200-200 0-110.495 89.472-200 200-200 110.491 0 200 89.471 200 200 0 110.53-89.431 200-200 200zm0-338c23.196 0 42 18.804 42 42s-18.804 42-42 42-42-18.804-42-42 18.804-42 42-42zm56 254c0 6.627-5.373 12-12 12h-88c-6.627 0-12-5.373-12-12v-24c0-6.627 5.373-12 12-12h12v-64h-12c-6.627 0-12-5.373-12-12v-24c0-6.627 5.373-12 12-12h64c6.627 0 12 5.373 12 12v100h12c6.627 0 12 5.373 12 12v24z"></path>
+                                 </svg>
+                                 <span>আপনার অ্যাকাউন্ট ব্যালেন্স</span>
+                              </span>
+                              <div class="flex items-center">
+                                 <span class="font-bold text-sm cost_alert_bl" style="color: #10B982 !important;">
+                                    ৳ 0                                  </span>
+                                 <div onclick="window.location.reload();" class="ml-2 p-1 rounded cursor-pointer" style="background-color: #FFFFFF; border: 1px solid #CBD5E1; color: #334155 !important;" title="Refresh Balance">
+                                    <svg viewBox="0 0 24 24" style="width: 15px; height: 15px; display: block;">
+                                       <path fill="currentColor" d="M2 12C2 16.97 6.03 21 11 21C13.39 21 15.68 20.06 17.4 18.4L15.9 16.9C14.63 18.25 12.86 19 11 19C4.76 19 1.64 11.46 6.05 7.05C10.46 2.64 18 5.77 18 12H15L19 16H19.1L23 12H20C20 7.03 15.97 3 11 3C6.03 3 2 7.03 2 12Z"></path>
+                                    </svg>
+                                 </div>
+                              </div>
+                           </div>
+
+                           <p class="text-xs flex items-center m-0" style="color: #475569 !important;">
+                              <svg aria-hidden="true" focusable="false" data-prefix="far" data-icon="info-circle" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="h-4 w-4 mr-1.5 flex-shrink-0" style="color: #10B982 !important;">
+                                 <path fill="currentColor" d="M256 8C119.043 8 8 119.083 8 256c0 136.997 111.043 248 248 248s248-111.003 248-248C504 119.083 392.957 8 256 8zm0 448c-110.532 0-200-89.431-200-200 0-110.495 89.472-200 200-200 110.491 0 200 89.471 200 200 0 110.53-89.431 200-200 200zm0-338c23.196 0 42 18.804 42 42s-18.804 42-42 42-42-18.804-42-42 18.804-42 42-42zm56 254c0 6.627-5.373 12-12 12h-88c-6.627 0-12-5.373-12-12v-24c0-6.627 5.373-12 12-12h12v-64h-12c-6.627 0-12-5.373-12-12v-24c0-6.627 5.373-12 12-12h64c6.627 0 12 5.373 12 12v100h12c6.627 0 12 5.373 12 12v24z"></path>
+                              </svg>
+                              <span>প্রোডাক্ট কিনতে আপনার প্রয়োজন</span>
+                              <span class="font-bold" style="color: #10B982 !important; padding: 0px 4px; font-size: 14px;">৳<span id="total_cost" style="color: #10B982 !important;">0</span></span> ।
+                           </p>
+                        </div>
+
+                        <div>
+                                                      <a href="../login.html" style="text-decoration: none !important; display: block; width: 100%;">
+                              <button class="gosizi-btn checkout_login" type="button"> LOG IN </button>
+                           </a>
+                                                   </div>
+                     </div>
+                  </div>
+               </section>
+            </div>
+         </form>
+      </div>
+
+      <!-- Rules & Conditions -->
+      <div class="mt-3 checkout-card rounded-md">
+         <h1 class="font-bold p-3 m-0 text-base" style="color: #1E293B !important;"> Rules &amp; Conditions </h1>
+         <hr style="border-color: #E2E8F0; margin: 0;">
+         <div class="p-3 rules-content" style="color: #334155 !important;">
+            <p>WORKING ALL DIVICE&nbsp;</p><p><br></p><p>x Cheats-x-non-root</p>
+         </div>
+      </div>
+   </div>
+</div>
+<!--- /checkout page--->
+
+
+<footer>
+    <!-- Footer Container -->
+    <div class="premium-footer">
+        <div class="social-links">
+            <a href="https://t.me/ODRJGJGFJ126" target="_blank" class="telegram-btn">
+                <i class="fab fa-telegram"></i> আমাদের টেলিগ্রামে জয়েন করুন
+            </a>
+        </div>
+
+        <div class="copyright">
+            &copy; 2026 Rafi Panel. All Rights Reserved.
+        </div>
+    </div>
+
+    <style>
+    .premium-footer {
+        text-align: center;
+        padding: 25px 10px;
+        background: #FFFFFF;
+        border-top: 1px solid #E2E8F0;
+        color: #64748B;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .telegram-btn {
+        display: inline-block;
+        margin-bottom: 16px;
+        padding: 11px 24px;
+        background: linear-gradient(90deg, #0088cc, #2AABEE);
+        color: white !important;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 14px;
+        box-shadow: 0 4px 14px rgba(42, 171, 238, 0.3);
+        transition: 0.3s;
+    }
+
+    .telegram-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 18px rgba(42, 171, 238, 0.45);
+    }
+
+    .copyright {
+        font-size: 13px;
+        color: #64748B;
+    }
+    </style>
+
+    
+            <div class="sticky-footer-container">
+                                                <div class="sticky-footer-item">
+                        <a href="../index.html"> <svg data-v-7cfb45cd="" width="25" height="25" viewBox="0 0 42 42" class="inline-block mb-1"><g data-v-7cfb45cd="" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><path data-v-7cfb45cd="" d="M21.0847458,3.38674884 C17.8305085,7.08474576 17.8305085,10.7827427 21.0847458,14.4807396 C24.3389831,18.1787365 24.3389831,22.5701079 21.0847458,27.6548536 L21.0847458,42 L8.06779661,41.3066256 L6,38.5331279 L6,26.2681048 L6,17.2542373 L8.88135593,12.4006163 L21.0847458,2 L21.0847458,3.38674884 Z" fill="currentColor" fill-opacity="0.1"></path> <path data-v-7cfb45cd="" d="M11,8 L33,8 L11,8 Z M39,17 L39,36 C39,39.3137085 36.3137085,42 33,42 L11,42 C7.6862915,42 5,39.3137085 5,36 L5,17 L7,17 L7,36 C7,38.209139 8.790861,40 11,40 L33,40 C35.209139,40 37,38.209139 37,36 L37,17 L39,17 Z" fill="currentColor"></path> <path data-v-7cfb45cd="" d="M22,27 C25.3137085,27 28,29.6862915 28,33 L28,41 L16,41 L16,33 C16,29.6862915 18.6862915,27 22,27 Z" stroke="currentColor" stroke-width="2" fill="currentColor" fill-opacity="0.1"></path> <rect data-v-7cfb45cd="" fill="currentColor" transform="translate(32.000000, 11.313708) scale(-1, 1) rotate(-45.000000) translate(-32.000000, -11.313708) " x="17" y="10.3137085" width="30" height="2" rx="1"></rect> <rect data-v-7cfb45cd="" fill="currentColor" transform="translate(12.000000, 11.313708) rotate(-45.000000) translate(-12.000000, -11.313708) " x="-3" y="10.3137085" width="30" height="2" rx="1"></rect></g></svg><br> <span>Home</span> </a>
+                    </div>
+                                                                                                                                                    <div class="sticky-footer-item">
+                        <a href="https://rafipanel.com/account"> <svg data-v-7cfb45cd="" width="25" height="25" viewBox="0 0 42 42" class="inline-block mb-1"><g data-v-7cfb45cd="" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><path data-v-7cfb45cd="" d="M14.7118754,20.0876892 L8.03575361,20.0876892 C5.82661462,20.0876892 4.03575361,18.2968282 4.03575361,16.0876892 L4.03575361,12.031922 C4.03575361,8.1480343 6.79157254,4.90780265 10.4544842,4.15995321 C8.87553278,8.5612583 8.1226025,14.3600511 10.9452499,15.5413938 C13.710306,16.6986332 14.5947501,18.3118357 14.7118754,20.0876892 Z M14.2420017,23.8186831 C13.515543,27.1052019 12.7414284,30.2811559 18.0438552,31.7330419 L18.0438552,33.4450645 C18.0438552,35.6542035 16.2529942,37.4450645 14.0438552,37.4450645 L9.90612103,37.4450645 C6.14196811,37.4450645 3.09051926,34.3936157 3.09051926,30.6294627 L3.09051926,27.813861 C3.09051926,25.604722 4.88138026,23.813861 7.09051926,23.813861 L14.0438552,23.813861 C14.1102948,23.813861 14.1763561,23.8154808 14.2420017,23.8186831 Z M20.7553776,32.160536 C23.9336213,32.1190063 23.9061943,29.4103976 33.8698747,31.1666916 C34.7935223,31.3295026 35.9925894,31.0627305 37.3154077,30.4407183 C37.09778,34.8980343 33.4149547,38.4450645 28.9036761,38.4450645 C24.9909035,38.4450645 21.701346,35.7767637 20.7553776,32.160536 Z" fill="currentColor" opacity="0.1"></path> <g data-v-7cfb45cd="" transform="translate(2.000000, 3.000000)"><path data-v-7cfb45cd="" d="M8.5,1 C4.35786438,1 1,4.35786438 1,8.5 L1,13 C1,14.6568542 2.34314575,16 4,16 L13,16 C14.6568542,16 16,14.6568542 16,13 L16,4 C16,2.34314575 14.6568542,1 13,1 L8.5,1 Z" stroke="currentColor" stroke-width="2"></path> <path data-v-7cfb45cd="" d="M4,20 C2.34314575,20 1,21.3431458 1,23 L1,27.5 C1,31.6421356 4.35786438,35 8.5,35 L13,35 C14.6568542,35 16,33.6568542 16,32 L16,23 C16,21.3431458 14.6568542,20 13,20 L4,20 Z" stroke="currentColor" stroke-width="2"></path> <path data-v-7cfb45cd="" d="M23,1 C21.3431458,1 20,2.34314575 20,4 L20,13 C20,14.6568542 21.3431458,16 23,16 L32,16 C33.6568542,16 35,14.6568542 35,13 L35,8.5 C35,4.35786438 31.6421356,1 27.5,1 L23,1 Z" stroke="currentColor" stroke-width="2"></path> <path data-v-7cfb45cd="" d="M34.5825451,33.4769886 L38.3146092,33.4322291 C38.8602707,33.4256848 39.3079219,33.8627257 39.3144662,34.4083873 C39.3145136,34.4123369 39.3145372,34.4162868 39.3145372,34.4202367 L39.3145372,34.432158 C39.3145372,34.9797651 38.8740974,35.425519 38.3265296,35.4320861 L34.5944655,35.4768456 C34.048804,35.4833899 33.6011528,35.046349 33.5946085,34.5006874 C33.5945611,34.4967378 33.5945375,34.4927879 33.5945375,34.488838 L33.5945375,34.4769167 C33.5945375,33.9293096 34.0349773,33.4835557 34.5825451,33.4769886 Z" fill="currentColor" transform="translate(36.454537, 34.454537) rotate(-315.000000) translate(-36.454537, -34.454537) "></path> <circle data-v-7cfb45cd="" stroke="currentColor" stroke-width="2" cx="27.5" cy="27.5" r="7.5"></circle></g></g></svg><br> <span>Account</span> </a>
+                    </div>
+                                    </div>
+    </footer>
+
+    
+    <script src="../assets/template/js/jquery-3.7.1.min.js"></script>
+    <script src="../assets/template/js/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="../assets/template/js/toastr/toastr.min.js"></script>
+
+    <script>
+        $(document).ready(function() {
+            // Sidebar Logic
+            $('.profile').on('click', function(e) {
+                e.stopPropagation();
+                $('#userMenu').removeClass('hidden').hide().fadeIn(250);
+            });
+            
+            $('.nav-overlay').on('click', function() {
+                $('#userMenu').fadeOut(250, function() {
+                    $(this).addClass('hidden');
+                });
+            });
+
+            // Original project script logic
+            $('#accountButton').click(function() {
+                $('.right-side-menu').toggleClass('active');
+                $('#overlay').toggle();
+            });
+        });
+    </script>
+    <!-- সম্পূর্ণ সাইটে রাইট-ক্লিক ও লং-প্রেস বন্ধ করার স্ক্রিপ্ট (ইনপুট ব্যতীত) -->
+    <script>
+        document.addEventListener('contextmenu', function(e) {
+            if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.isContentEditable) {
+                return;
+            }
+            e.preventDefault();
+        });
+    </script>
+
+        <!-- resources/views/scripts/whatsapp-support.blade.php -->
+<style>
+#bwb-help-container {
+    position: fixed;
+    bottom: 85px;
+    right: 18px;
+    z-index: 999999;
+    pointer-events: none;
+}
+
+#bwb-help-inner {
+    display: flex;
+    align-items: center;
+    opacity: 0;
+    transform: translateY(15px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    pointer-events: auto;
+}
+
+#bwb-help-inner.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* "সাহায্য লাগবে ?" কালো টুলটিপ */
+#bwb-help-text {
+    background-color: #1E293B !important;
+    color: #FFFFFF !important;
+    padding: 9px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-right: 10px;
+    white-space: nowrap;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.25);
+    font-family: inherit;
+    line-height: 1;
+}
+
+/* স্ক্রিনশটের মতো নীল গোল টেলিগ্রাম বাটন */
+#bwb-help-btn {
+    background: linear-gradient(135deg, #2AABEE, #229ED9) !important;
+    border: 2px solid #FFFFFF !important;
+    border-radius: 50% !important;
+    width: 52px !important;
+    height: 52px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #FFFFFF !important;
+    font-size: 24px !important;
+    box-shadow: 0 6px 18px rgba(42, 171, 238, 0.45) !important;
+    cursor: pointer !important;
+    text-decoration: none !important;
+    transition: all 0.3s ease !important;
+}
+
+#bwb-help-btn:hover {
+    transform: scale(1.08) !important;
+    box-shadow: 0 8px 22px rgba(42, 171, 238, 0.6) !important;
+}
+</style>
+
+<div id="bwb-help-container">
+    <div id="bwb-help-inner">
+        <div id="bwb-help-text">সাহায্য লাগবে ?</div>
+        <a id="bwb-help-btn"
+           href="https://t.me/RAFIGAMING07"
+           target="_blank"
+           aria-label="Telegram Support">
+            <i class="fa-brands fa-telegram"></i>
+        </a>
+    </div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const wrapper = document.getElementById("bwb-help-inner");
+    setTimeout(() => {
+        if(wrapper) {
+            wrapper.classList.add("visible");
+        }
+    }, 300);
+});
+</script>    <script>
+$(document).ready(function() {
+    const $playerId = $('#player_id');
+    const $playerIdError = $("#player_id_error");
+    const $gameAccount = $('#game_account');
+    const $gameAccountError = $("#game_account_error");
+    const $gamePassword = $('#game_password');
+    const $gamePasswordError = $("#game_password_error");
+    const $addMoneyInstruction = $('#add_money_instruction');
+    const $wallet = $('#wallet');
+    const $walletBalance = $('#wallet_balance');
+    const $variationId = $('#variation_id');
+    const $variationPrice = $('#variation_price');
+    const $totalCost = $('#total_cost');
+    const $paymentMethod = $('#payment_method');
+    const $quantityInput = $('#quantity');
+    const $buyNow = $("#buy_now");
+    const $addFund = $("#add_fund");
+
+    function showError($element, message) {
+        $element.html(`<div class='alert alert-white alert-p5 m-lr-7'>${message}</div>`);
+    }
+
+    function clearError($element) {
+        $element.html("");
+    }
+
+    function handleInputError($input, $errorElement, message) {
+        $input.on('keyup', function() {
+            if ($(this).val() === "") {
+                showError($errorElement, message);
+            } else {
+                clearError($errorElement);
+            }
+        });
+    }
+
+    handleInputError($playerId, $playerIdError, "Player id required");
+    handleInputError($gameAccount, $gameAccountError, "Gmail/number required");
+    handleInputError($gamePassword, $gamePasswordError, "Password required");
+
+    $('#payment_gateway').on('click', function() {
+        $addMoneyInstruction.show();
+    });
+
+    $wallet.on('click', function() {
+        $addMoneyInstruction.hide();
+    });
+    
+    $("#buyNowForm").on("submit", function () {
+        $buyNow.prop("disabled", true);
+    });
+
+    function selectVariation() {
+        $('.variation_list').click(function() {
+            var clickedVariation = $(this);
+            var hasStockoutClass = clickedVariation.hasClass('stockout');
+
+            if (!hasStockoutClass) {
+                $('.variation_list').removeClass('selected_variation');
+                clickedVariation.addClass('selected_variation');
+                $('.variation_list').each(function() {
+                    var svg = $(this).find('svg');
+                    if ($(this).hasClass('selected_variation')) {
+                        svg.attr('data-icon', 'check-circle');
+                        svg.html('<path fill="currentColor" d="M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z"></path>');
+                        svg.css('color', 'var(--theme-color)');
+                    } else {
+                        svg.attr('data-icon', 'circle');
+                        svg.html('<path fill="currentColor" d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path>');
+                        svg.css('color', '');
+                    }
+                });
+                $('#quantity').val("1");
+                $('#variation_id').val(clickedVariation.attr('id'));
+                $('#variation_price').val(clickedVariation.data('price'));
+                enableBuyNow();
+                const unitCost = parseFloat($variationPrice.val());
+                autoSelectPaymentMethod(unitCost);
+                if (!isNaN(unitCost)) {
+                    $totalCost.text(unitCost.toFixed(0));
+                } else {
+                    $totalCost.text("0");
+                }
+                checkWallet();
+            }
+        });
+    }
+
+    function selectPaymentMethod() {
+        $('.pm_list').click(function() {
+            var clickedPM = $(this);
+            
+            // ব্রাউজার কম্প্যাটিবল ক্লাস প্রসেস
+            $('.pm_list').removeClass('active_pm');
+            clickedPM.addClass('active_pm');
+            
+            $('.pm_list .check_selected').removeClass('element-check-label');
+            clickedPM.find('.check_selected').addClass('element-check-label');
+            $('#payment_method').val(clickedPM.attr('id'));
+            checkWallet();
+        });
+    }
+
+    function checkWallet() {
+        const variationPrice = parseFloat($variationPrice.val());
+        const paymentMethod = $paymentMethod.val();
+        
+        const walletBalanceText = $walletBalance.length ? $walletBalance.text() : "0";
+        const walletBalance = parseFloat(walletBalanceText) || 0;
+
+        if ($('#quantity').length) {
+            var getQuantity = $('#quantity').val();
+        } else {
+            var getQuantity = 1;
+        }
+        var calNewCost = variationPrice * getQuantity;
+
+        if (!isNaN(calNewCost)) {
+            if (paymentMethod === "wallet" && calNewCost > walletBalance) {
+                disableBuyNow();
+            } else {
+                enableBuyNow();
+            }
+        } else {
+            disableBuyNow(); 
+        }
+    }
+
+    function disableBuyNow() {
+        $buyNow.prop("disabled", true);
+        $addFund.show();
+    }
+
+    // বাটন এনেবেল করার ফাংশন
+    function enableBuyNow() {
+        $buyNow.prop("disabled", false);
+        $addFund.hide();
+    }
+
+    function handleQuantityChange() {
+        $(document).on('click', '.quantity-options div', function() {
+            var $quantityInput = $('#quantity');
+            var currentValue = parseInt($quantityInput.val());
+            if ($(this).is('#decrease') && currentValue > 1) {
+                $quantityInput.val(currentValue - 1);
+            } else if ($(this).is('#increase')) {
+                $quantityInput.val(currentValue + 1);
+            }
+            const unitCost = parseFloat($variationPrice.val());
+            const newQuantity = parseInt($quantityInput.val());
+            const newCost = unitCost * newQuantity;
+
+            if (!isNaN(newCost)) {
+                $totalCost.text(newCost.toFixed(0));
+            } else {
+                $totalCost.text("0");
+            }
+            autoSelectPaymentMethod(newCost);
+        });
+
+        $(document).on('change', '#quantity', function() {
+            const unitCost = parseFloat($variationPrice.val());
+            const newQuantity = parseInt($quantityInput.val());
+            const newCost = unitCost * newQuantity;
+
+            if (!isNaN(newCost)) {
+                $totalCost.text(newCost.toFixed(0));
+            } else {
+                $totalCost.text("0");
+            }
+            autoSelectPaymentMethod(newCost);
+        });
+    }
+
+    function autoSelectPaymentMethod(cost) {
+        if (isNaN(cost)) {
+            cost = 0;
+        }
+        const walletBalanceText = $walletBalance.length ? $walletBalance.text() : "0";
+        const walletBalance = parseFloat(walletBalanceText) || 0;
+
+        if (walletBalance < cost) {
+            $('#payment_gateway').click();
+        }
+
+        if ($('#payment_method').val() == "wallet" && cost > walletBalance) {
+            disableBuyNow();
+        } else {
+            if (!isNaN(parseFloat($variationPrice.val()))) {
+                enableBuyNow();
+            }
+        }
+    }
+
+    function initializePaymentMethod() {
+        const walletBalanceText = $walletBalance.length ? $walletBalance.text() : "0";
+        const walletBalance = parseFloat(walletBalanceText) || 0;
+
+        if ($walletBalance.length && walletBalanceText !== "") {
+            if (walletBalance > 0) {
+                $wallet.click();
+            } else {
+                $('#payment_gateway').click();
+            }
+        } else {
+            $('#payment_gateway').click(); 
+        }
+    }
+
+    // Initialize event handlers
+    selectVariation();
+    selectPaymentMethod();
+    handleQuantityChange();
+    initializePaymentMethod();
+});
+</script>    
+
+</div>
+</body>
+</html>

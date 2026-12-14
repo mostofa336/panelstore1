@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>My Account - LEADER PANEL SHOP</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="LEADER PANEL SHOP – Fast, secure & trusted Free Fire Panel and Mod Apk in Bangladesh." />
+    <link rel="shortcut icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2310B982%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2240%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%23ffffff%22%3ELP%3C%2Ftext%3E%3C%2Fsvg%3E">
+
+    <link rel="stylesheet" href="assets/template/css/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/template/fonts/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="assets/template/js/toastr/toastr.min.css">
+    <link rel="stylesheet" href="assets/template/css/tailwindcss.css">
+    <link rel="stylesheet" href="assets/template/css/styles.css%253Fv=430.css">
+    <link rel="stylesheet" href="assets/template/css/custom-styles.css%253Fv=455.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --theme-color: #10B982;
+            --bg-light: #F8FAFC;
+            --card-white: #FFFFFF;
+            --border-light: #E2E8F0;
+            --text-dark: #1E293B;
+            --text-muted: #64748B;
+        }
+        body, html, .body-bg {
+            background-color: var(--bg-light) !important;
+            background-image: none !important;
+            color: var(--text-dark) !important;
+        }
+        body { padding-bottom: 70px; }
+        .header {
+            background-color: #FFFFFF !important;
+            border-bottom: 1px solid var(--border-light);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+        .balance-pill {
+            background-color: #FFFFFF !important;
+            border: 1px solid #E2E8F0 !important;
+            color: #1E293B !important;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+        .profile-img-btn {
+            width: 38px !important;
+            height: 38px !important;
+            border-radius: 50%;
+            border: 2px solid #10B982;
+            object-fit: cover;
+        }
+        #userMenu { z-index: 999999 !important; }
+        .nav-overlay { background-color: rgba(15, 23, 42, 0.5) !important; backdrop-filter: blur(4px); }
+        .profile-sidebar {
+            background-color: #FFFFFF !important;
+            border-left: 1px solid #E2E8F0 !important;
+            width: 300px !important;
+            height: 100vh !important;
+            position: fixed !important;
+            top: 0;
+            right: 0;
+            display: flex !important;
+            flex-direction: column !important;
+            box-shadow: -10px 0 40px rgba(15, 23, 42, 0.12);
+            overflow: hidden;
+        }
+        .sidebar-header { padding: 30px 20px; background: #F8FAFC; border-bottom: 1px solid #E2E8F0; flex-shrink: 0; text-align: center; }
+        .sidebar-body { flex-grow: 1; overflow-y: auto !important; padding: 15px 0; }
+        .sidebar-footer { padding: 20px; background: #F8FAFC; border-top: 1px solid #E2E8F0; flex-shrink: 0; }
+        .sidebar-link {
+            display: flex !important; align-items: center !important; gap: 15px; padding: 12px 20px; margin: 6px 15px;
+            background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 12px; color: #1E293B !important;
+            text-decoration: none !important; font-weight: 600;
+        }
+        .sidebar-link:hover { border-color: var(--theme-color); background: #ECFDF5; color: #059669 !important; }
+        .sidebar-link i { color: var(--theme-color); width: 20px; text-align: center; }
+        .account-card {
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            border-radius: 16px;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+        }
+        .key-box {
+            font-family: monospace;
+            background: #F8FAFC;
+            border: 1px solid #CBD5E1;
+            border-radius: 10px;
+            padding: 8px 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            user-select: text !important;
+        }
+        .sticky-footer-container {
+            background-color: #FFFFFF !important;
+            border-top: 1px solid #E2E8F0 !important;
+            box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.04) !important;
+        }
+        .sticky-footer-item a { color: #475569 !important; font-weight: 600; text-decoration: none !important; }
+        .sticky-footer-item a:hover { color: #10B982 !important; }
+    </style>
+</head>
+<body>
+<div class="body-bg">
+
+<div class="header">
+  <div class="container m-auto px-3 py-2.5 md:px-0">
+    <nav class="flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2 no-underline" style="text-decoration:none !important;">
+        <span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#10B982,#059669);color:#fff;box-shadow:0 3px 10px rgba(16,185,130,0.3);flex-shrink:0;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l7 4v6c0 5-3.5 9-7 10-3.5-1-7-5-7-10V6l7-4z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg>
+        </span>
+        <span style="display:flex;flex-direction:column;line-height:1.05;">
+          <span style="font-weight:900;font-size:15px;letter-spacing:0.4px;color:#0F172A;">LEADER <span style="color:#10B982;">PANEL</span></span>
+          <span style="font-weight:800;font-size:10px;letter-spacing:2px;color:#64748B;">SHOP</span>
+        </span>
+      </a>
+
+      <div class="relative flex items-center gap-2.5">
+          <nav class="hidden md:block mr-4">
+              <a href="index.html#topup" class="mx-2 font-bold text-slate-700 hover:text-[#10B982] no-underline transition">Topup</a>
+              <a href="https://t.me/mia_shab" target="_blank" class="mx-2 font-bold text-slate-700 hover:text-[#10B982] no-underline transition">Contact Us</a>
+          </nav>
+          <div class="flex items-center gap-2">
+            <a href="login.html" class="rounded-full px-4 py-1.5 text-xs font-bold no-underline transition shadow-sm" style="background-color: #FFFFFF !important; color: #1E293B !important; border: 1px solid #CBD5E1 !important;">LOGIN</a>
+            <a href="register.html" class="rounded-full px-4 py-1.5 text-xs font-bold no-underline transition shadow-sm" style="background-color: #10B982 !important; color: #FFFFFF !important; border: 1px solid #10B982 !important;">REGISTER</a>
+          </div>
+      </div>
+    </nav>
+  </div>
+</div>
+
+<div class="container m-auto px-3 py-4" style="max-width: 960px; min-height: 75vh;">
+    <div id="account-loading" class="account-card p-6 text-center text-sm font-bold text-slate-500">
+        অ্যাকাউন্ট তথ্য লোড হচ্ছে...
+    </div>
+
+    <div id="account-guest" class="account-card p-6 text-center" style="display:none;">
+        <h2 class="text-xl font-bold mb-2" style="color:#1E293B;">অ্যাকাউন্ট লগইন করা নেই</h2>
+        <p class="text-sm text-slate-500 mb-4">নতুন অ্যাকাউন্ট তৈরি করে ৳5 বোনাস নিন এবং তাৎক্ষণিক প্যানেল Key জেনারেট করুন।</p>
+        <div class="flex justify-center gap-3">
+            <a href="login.html" class="rounded-xl px-5 py-2.5 text-xs font-bold no-underline" style="background:#FFFFFF;color:#1E293B;border:1px solid #CBD5E1;">LOGIN</a>
+            <a href="register.html" class="rounded-xl px-5 py-2.5 text-xs font-bold no-underline" style="background:#10B982;color:#FFFFFF;">REGISTER (+৳5 BONUS)</a>
+        </div>
+    </div>
+
+    <div id="account-dashboard" style="display:none;">
+        <!-- Profile & Wallet Summary -->
+        <div class="account-card p-4 mb-4 flex flex-wrap items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <img id="acc-avatar" src="" alt="User" class="rounded-full" style="width:56px;height:56px;border:2px solid #10B982;">
+                <div>
+                    <h1 id="acc-name" class="text-lg font-extrabold m-0" style="color:#0F172A;"></h1>
+                    <div id="acc-email" class="text-xs text-slate-500"></div>
+                    <div id="acc-phone" class="text-xs text-slate-500"></div>
+                </div>
+            </div>
+            <div class="flex items-center gap-3">
+                <div class="px-4 py-2 rounded-2xl text-right" style="background:#ECFDF5;border:1px solid #A7F3D0;">
+                    <div class="text-xs font-bold" style="color:#059669;">Wallet Balance</div>
+                    <div class="text-xl font-black" style="color:#10B982;">৳<span id="acc-balance">0</span></div>
+                </div>
+                <button type="button" id="acc-logout-btn" class="px-4 py-2.5 rounded-xl text-xs font-bold border-0 cursor-pointer" style="background:#FEE2E2;color:#DC2626;">
+                    LOGOUT
+                </button>
+            </div>
+        </div>
+
+        <!-- Purchased Keys & Orders -->
+        <div class="account-card p-4 mb-4">
+            <div class="flex items-center justify-between mb-3">
+                <h2 class="text-base font-extrabold m-0" style="color:#0F172A;">My Purchased Keys &amp; Orders</h2>
+                <a href="index.html#topup" class="text-xs font-bold no-underline px-3 py-1.5 rounded-lg" style="background:#10B982;color:#fff;">+ Buy New Key</a>
+            </div>
+            <div id="acc-orders-list" class="space-y-3"></div>
+        </div>
+
+        <!-- Wallet Transactions -->
+        <div class="account-card p-4 mb-4">
+            <h2 class="text-base font-extrabold mb-3" style="color:#0F172A;">Wallet Transactions</h2>
+            <div id="acc-tx-list" class="space-y-2"></div>
+        </div>
+
+        <!-- License Key Verification -->
+        <div class="account-card p-4">
+            <h2 class="text-base font-extrabold mb-2" style="color:#0F172A;">Verify License Key</h2>
+            <p class="text-xs text-slate-500 mb-3">যেকোনো জেনারেট করা Key এখানে দিয়ে স্ট্যাটাস ও মেয়াদ যাচাই করুন।</p>
+            <div class="flex gap-2">
+                <input id="verify-key-input" type="text" placeholder="LPS-XCHEATS-1D-XXXX-XXXX-XXXX" style="flex:1;background:#F8FAFC;border:1px solid #CBD5E1;border-radius:10px;padding:10px 12px;font-size:13px;font-family:monospace;user-select:text !important;">
+                <button type="button" id="verify-key-btn" style="background:#10B982;color:#fff;border:none;border-radius:10px;padding:10px 16px;font-size:12px;font-weight:800;cursor:pointer;">VERIFY</button>
+            </div>
+            <div id="verify-key-result" class="mt-3 text-xs font-bold" style="display:none;"></div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="premium-footer" style="text-align:center;padding:25px 10px;background:#FFFFFF;border-top:1px solid #E2E8F0;color:#64748B;">
+        <div class="social-links" style="margin-bottom:14px;">
+            <a href="https://t.me/LEADER_SHOP_V1" target="_blank" style="display:inline-block;padding:11px 24px;background:linear-gradient(90deg,#0088cc,#2AABEE);color:#fff;text-decoration:none;border-radius:50px;font-weight:600;font-size:14px;">
+                <i class="fab fa-telegram"></i> আমাদের টেলিগ্রামে জয়েন করুন
+            </a>
+        </div>
+        <div style="font-size:13px;">&copy; 2026 LEADER PANEL SHOP. All Rights Reserved.</div>
+    </div>
+
+    <div class="sticky-footer-container">
+        <div class="sticky-footer-item">
+            <a href="index.html">
+                <i class="fas fa-home text-lg mb-1"></i><br><span>Home</span>
+            </a>
+        </div>
+        <div class="sticky-footer-item">
+            <a href="account.html">
+                <i class="fas fa-user text-lg mb-1" style="color:#10B982;"></i><br><span style="color:#10B982;">Account</span>
+            </a>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/template/js/jquery-3.7.1.min.js"></script>
+<script src="assets/template/js/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="assets/template/js/toastr/toastr.min.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js"></script>
+<script src="assets/firebase-bridge.js"></script>
+<script src="assets/app-auth.js"></script>
+<script>
+function esc(s) {
+    return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+window.lpsOnAccountGuest = function() {
+    document.getElementById('account-loading').style.display = 'none';
+    document.getElementById('account-guest').style.display = 'block';
+};
+
+window.lpsOnAccountData = function(data) {
+    document.getElementById('account-loading').style.display = 'none';
+    document.getElementById('account-dashboard').style.display = 'block';
+
+    var u = data.user;
+    document.getElementById('acc-name').textContent = u.name;
+    document.getElementById('acc-email').textContent = u.email;
+    document.getElementById('acc-phone').textContent = u.phone;
+    document.getElementById('acc-balance').textContent = u.balance;
+    document.getElementById('acc-avatar').src = 'https://ui-avatars.com/api/?name=' + encodeURIComponent(u.name) + '&size=128&background=10B982&color=fff';
+
+    document.getElementById('acc-logout-btn').onclick = function() {
+        var fetcher = window.lpsApiFetch || fetch;
+        fetcher('/api/auth/logout', { method: 'POST', headers: { 'X-Requested-With': 'XMLHttpRequest' }, credentials: 'same-origin' }).then(function() {
+            window.location.href = 'index.html';
+        });
+    };
+
+    var verifyBtn = document.getElementById('verify-key-btn');
+    if (verifyBtn) {
+        verifyBtn.onclick = function() {
+            var keyVal = (document.getElementById('verify-key-input').value || '').trim();
+            var resBox = document.getElementById('verify-key-result');
+            if (!keyVal) return;
+            fetch('/api/keys/verify', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'X-Requested-With': 'XMLHttpRequest' },
+                credentials: 'same-origin',
+                body: JSON.stringify({ key: keyVal })
+            }).then(function(r) { return r.json(); }).then(function(d) {
+                resBox.style.display = 'block';
+                if (d.valid) {
+                    resBox.style.cssText = 'display:block;padding:10px 12px;border-radius:10px;background:#ECFDF5;border:1px solid #A7F3D0;color:#059669;';
+                    resBox.innerHTML = '✓ VALID (' + esc(d.status) + ') — ' + esc(d.productName) + ' (' + esc(d.variationLabel) + ')<br>Expires: ' + esc(new Date(d.expiresAt).toLocaleString());
+                } else {
+                    resBox.style.cssText = 'display:block;padding:10px 12px;border-radius:10px;background:#FEF2F2;border:1px solid #FECACA;color:#DC2626;';
+                    resBox.textContent = d.error || ('Status: ' + (d.status || 'INVALID'));
+                }
+            });
+        };
+    }
+
+    var ordersEl = document.getElementById('acc-orders-list');
+    var orders = data.orders || [];
+    if (orders.length === 0) {
+        ordersEl.innerHTML = '<div class="p-4 text-center text-sm text-slate-500 rounded-xl" style="background:#F8FAFC;border:1px dashed #CBD5E1;">এখনো কোনো অর্ডার করা হয়নি। হোমপেজ থেকে প্রোডাক্ট কিনুন এবং Key জেনারেট করুন!</div>';
+    } else {
+        ordersEl.innerHTML = orders.map(function(o, oIdx) {
+            var keysHtml = (o.keys || []).map(function(k, kIdx) {
+                return '<div class="key-box mb-1.5"><span style="font-weight:800;font-size:13px;color:#0F172A;word-break:break-all;">' + esc(k) + '</span>' +
+                    '<button type="button" class="acc-copy-btn" data-order-idx="' + oIdx + '" data-key-idx="' + kIdx + '" style="background:#10B982;color:#fff;border:none;border-radius:8px;padding:5px 10px;font-size:11px;font-weight:800;cursor:pointer;">COPY</button></div>';
+            }).join('');
+            if (!keysHtml && o.status === 'pending') {
+                keysHtml = '<div class="text-xs font-semibold text-amber-600">পেমেন্ট ভেরিফিকেশন পেন্ডিং আছে (TrxID: ' + esc(o.trxId || '') + ')</div>';
+            }
+            return '<div class="p-3 rounded-xl" style="background:#FFFFFF;border:1px solid #E2E8F0;">' +
+                '<div class="flex flex-wrap items-center justify-between gap-2 mb-2">' +
+                '<div><span class="font-extrabold text-sm" style="color:#0F172A;">' + esc(o.productName) + '</span>' +
+                '<span class="text-xs text-slate-500 ml-2">(' + esc(o.variationLabel) + ' × ' + esc(o.quantity) + ')</span></div>' +
+                '<div class="flex items-center gap-2">' +
+                '<span class="text-xs font-bold" style="color:#10B982;">৳' + esc(o.totalCost) + '</span>' +
+                '<span class="px-2.5 py-1 rounded-lg text-xs font-bold uppercase" style="background:' + (o.status === 'completed' ? '#ECFDF5' : '#FEF3C7') + ';color:' + (o.status === 'completed' ? '#059669' : '#D97706') + ';">' + esc(o.status) + '</span>' +
+                '</div></div>' +
+                keysHtml +
+                '<div class="text-xs text-slate-400 mt-1">Order #' + esc(o.id) + ' • ' + new Date(o.createdAt).toLocaleString() + '</div>' +
+                '</div>';
+        }).join('');
+        ordersEl.querySelectorAll('.acc-copy-btn').forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                var oIdx = parseInt(btn.getAttribute('data-order-idx') || '0', 10);
+                var kIdx = parseInt(btn.getAttribute('data-key-idx') || '0', 10);
+                var keyVal = ((orders[oIdx] || {}).keys || [])[kIdx] || '';
+                if (keyVal && window.lpsCopyText) window.lpsCopyText(keyVal, btn);
+            });
+        });
+    }
+
+    var txEl = document.getElementById('acc-tx-list');
+    var txs = u.transactions || [];
+    txEl.innerHTML = txs.map(function(tx) {
+        var isPlus = tx.amount >= 0;
+        return '<div class="flex items-center justify-between p-2.5 rounded-xl" style="background:#F8FAFC;border:1px solid #E2E8F0;">' +
+            '<div><div class="text-xs font-bold" style="color:#1E293B;">' + esc(tx.note) + '</div>' +
+            '<div class="text-xs text-slate-400">' + new Date(tx.createdAt).toLocaleString() + '</div></div>' +
+            '<div class="text-sm font-extrabold" style="color:' + (isPlus ? '#10B982' : '#EF4444') + ';">' + (isPlus ? '+' : '') + '৳' + esc(tx.amount) + '</div>' +
+            '</div>';
+    }).join('');
+};
+</script>
+</div>
+</body>
+</html>
